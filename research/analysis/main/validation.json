@@ -1,0 +1,18 @@
+{
+  "runs": 96,
+  "measurements": 480000,
+  "integrity_passed": 96,
+  "failures": {
+    "PostgreSQL:40001": 2492
+  },
+  "retries": {
+    "PostgreSQL": 21700,
+    "CockroachDB": 0
+  },
+  "sha256": {
+    "measurements.csv": "2b0f065b8c1f0c2a26773c2b04f0fe79ad93753565372db6b93b2796b63d3e46",
+    "runs.csv": "7a4edc2fe4665340ae89fd97e37571e16a82c95f15b337475b8c525d374925c0",
+    "metadata.json": "829066d039a5a11b437af123f5d4b34dde2d8aca05f4e0f1612ca2c777fd40d6",
+    "resume_events.jsonl": "7d2e191000df20c8cd7fbdca25aa5173e5e9d51f2977a939d4db88b7e94b2769"
+  }
+}

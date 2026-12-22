@@ -1,0 +1,13 @@
+{
+  "primary_threshold_ms":10,
+  "sensitivity_thresholds_ms":[5,10,20],
+  "required_fraction":0.95,
+  "confidence_z":1.6448536269514722,
+  "clients":[1,4,8],
+  "scenarios":["register","change_status"],
+  "operations_per_run":5000,
+  "warmup_per_run":200,
+  "repetitions":8,
+  "retry_limit":3,
+  "order_seed":20261221
+}

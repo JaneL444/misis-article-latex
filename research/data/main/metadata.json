@@ -1,0 +1,55 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "",
+  "logical_cpus": 9,
+  "python": "3.12.16",
+  "psycopg": "3.3.10",
+  "protocol": {
+    "primary_threshold_ms": 10,
+    "sensitivity_thresholds_ms": [
+      5,
+      10,
+      20
+    ],
+    "required_fraction": 0.95,
+    "confidence_z": 1.6448536269514722,
+    "clients": [
+      1,
+      4,
+      8
+    ],
+    "scenarios": [
+      "register",
+      "change_status"
+    ],
+    "operations_per_run": 5000,
+    "warmup_per_run": 200,
+    "repetitions": 8,
+    "retry_limit": 3,
+    "order_seed": 20261221
+  },
+  "n": 5000,
+  "versions": {
+    "PostgreSQL": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+    "CockroachDB": "CockroachDB CCL v25.4.0 (x86_64-pc-linux-gnu, built 2025/10/28 18:45:28, go1.23.12 X:nocoverageredesign)"
+  },
+  "pg_settings": {
+    "fsync": "on",
+    "synchronous_commit": "on",
+    "full_page_writes": "on"
+  },
+  "cr_nodes": [
+    [
+      1,
+      "127.0.0.1:26257"
+    ],
+    [
+      2,
+      "127.0.0.1:26258"
+    ],
+    [
+      3,
+      "127.0.0.1:26259"
+    ]
+  ]
+}

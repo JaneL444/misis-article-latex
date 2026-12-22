@@ -1,0 +1,13 @@
+db,scenario,clients,run,n,integrity,seconds
+PostgreSQL,register,8,1,256,1,0.379594
+PostgreSQL,change_status,4,1,256,1,0.321217
+PostgreSQL,change_status,1,1,256,1,0.543815
+CockroachDB,change_status,8,1,256,1,1.677574
+PostgreSQL,change_status,8,1,256,1,0.475929
+CockroachDB,register,1,1,256,1,5.618972
+CockroachDB,register,8,1,256,1,1.757581
+CockroachDB,change_status,1,1,256,1,5.122054
+CockroachDB,register,4,1,256,1,2.086911
+PostgreSQL,register,4,1,256,1,0.272025
+CockroachDB,change_status,4,1,256,1,2.540223
+PostgreSQL,register,1,1,256,1,0.737847

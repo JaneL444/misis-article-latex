@@ -1,0 +1,81 @@
+{
+  "phase_counts": {
+    "1": 66,
+    "2": 6,
+    "3": 24
+  },
+  "diagnostics_per_config": {
+    "PostgreSQL:register:1": {
+      "observed_min": 0.9922,
+      "observed_max": 0.9998
+    },
+    "PostgreSQL:register:4": {
+      "observed_min": 0.7538,
+      "observed_max": 0.9924
+    },
+    "PostgreSQL:register:8": {
+      "observed_min": 0.305,
+      "observed_max": 0.8816
+    },
+    "CockroachDB:register:1": {
+      "observed_min": 0.0006,
+      "observed_max": 0.8834
+    },
+    "CockroachDB:register:4": {
+      "observed_min": 0.0044,
+      "observed_max": 0.6202
+    },
+    "CockroachDB:register:8": {
+      "observed_min": 0.0,
+      "observed_max": 0.033
+    },
+    "PostgreSQL:change_status:1": {
+      "observed_min": 0.9682,
+      "observed_max": 0.9998
+    },
+    "PostgreSQL:change_status:4": {
+      "observed_min": 0.9488,
+      "observed_max": 0.998
+    },
+    "PostgreSQL:change_status:8": {
+      "observed_min": 0.8026,
+      "observed_max": 0.9118
+    },
+    "CockroachDB:change_status:1": {
+      "observed_min": 0.0194,
+      "observed_max": 0.9136
+    },
+    "CockroachDB:change_status:4": {
+      "observed_min": 0.0,
+      "observed_max": 0.3696
+    },
+    "CockroachDB:change_status:8": {
+      "observed_min": 0.0,
+      "observed_max": 0.2228
+    }
+  },
+  "disagreements": [
+    {
+      "db": "CockroachDB",
+      "scenario": "change_status",
+      "clients": "1",
+      "run": "5",
+      "threshold_ms": "20",
+      "n": "5000",
+      "k": "4770",
+      "failed": "0",
+      "retries": "0",
+      "integrity": "1",
+      "observed": "0.954",
+      "wilson_lower": "0.9488766158064953",
+      "point_decision": "1",
+      "wilson_decision": "0",
+      "p50_success_ms": "9.0201085",
+      "p95_success_ms": "19.605774900000004"
+    }
+  ],
+  "rho_valid_workers": 366,
+  "rho_total_workers": 416,
+  "max_abs_rho": 0.8158399691762266,
+  "median_run_absolute_rho": 0.15807197675352436
+}
